@@ -1,0 +1,36 @@
+[
+  {
+    "id": "test",
+    "short": "netcup",
+    "name": "Netcup.com",
+    "url": "https://dc00.dropcord.net",
+    "provider": "Dropcord.net",
+    "country": "Germany",
+    "city": "Nuremberg",
+    "promo_code": null,
+    "buy_url": null,
+    "status": "dc00.dropcord.net:8080"
+  },
+  {
+    "id": "vps-cz",
+    "name": "VPS.cz",
+    "url": "https://dc01.dropcord.net",
+    "provider": "VPS.cz",
+    "country": "Czechia",
+    "city": "Prague",
+    "promo_code": null,
+    "buy_url": null,
+    "status": "dc01.dropcord.net:8080"
+  },
+  {
+    "id": "centrixnodes",
+    "name": "CentrixNodes.net",
+    "url": "https://dc02.dropcord.net",
+    "provider": "CentrixNodes.net",
+    "country": "USA",
+    "city": "Buffalo",
+    "promo_code": null,
+    "buy_url": null,
+    "status": "dc02.dropcord.net:8080"
+  }
+]

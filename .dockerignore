@@ -1,0 +1,9 @@
+*
+!Cargo.toml
+!Cargo.lock
+!LICENSE
+!CHANGELOG.md
+!crates
+!tools
+!deploy/linux
+crates/dropcord-desktop/gen
